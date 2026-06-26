@@ -106,17 +106,17 @@
 #endif
 
 #define AUXINPUT0_PORT          GPIOA // Safety door
-#define AUXINPUT0_PIN           3
+#define AUXINPUT0_PIN           5
 #define AUXINPUT1_PORT          GPIOA
-#define AUXINPUT1_PIN           3
-#define AUXINPUT2_PORT          GPIOC // Probe
-#define AUXINPUT2_PIN           14
-#define AUXINPUT3_PORT          GPIOA // Reset/EStop
-#define AUXINPUT3_PIN           5
-#define AUXINPUT4_PORT          GPIOA // Feed hold
-#define AUXINPUT4_PIN           6
-#define AUXINPUT5_PORT          GPIOA // Cycle start
-#define AUXINPUT5_PIN           2
+#define AUXINPUT1_PIN           5
+#define AUXINPUT2_PORT          GPIOA // Probe
+#define AUXINPUT2_PIN           0
+#define AUXINPUT3_PORT          GPIOC // Reset/EStop
+#define AUXINPUT3_PIN           14
+#define AUXINPUT4_PORT          GPIOC // Feed hold
+#define AUXINPUT4_PIN           2
+#define AUXINPUT5_PORT          GPIOC // Cycle start
+#define AUXINPUT5_PIN           3
 
 // Define user-control controls (cycle start, reset, feed hold) input pins.
 #if CONTROL_ENABLE & CONTROL_HALT
